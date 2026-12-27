@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PioneerASO：App Store キーワードを追う Mac アプリ</title>
+<meta name="description" content="App Store のキーワードの順位、人気度、難易度を Mac で記録し、新しいキーワード探しやメタデータの作成に役立てるツールです。現在開発中で、まだダウンロードできません。">
+<link rel="canonical" href="https://cpe-group-admin.github.io/PioneerASO/ja/">
+<link rel="alternate" hreflang="en" href="https://cpe-group-admin.github.io/PioneerASO/">
+<link rel="alternate" hreflang="zh-Hans" href="https://cpe-group-admin.github.io/PioneerASO/zh/">
+<link rel="alternate" hreflang="ja" href="https://cpe-group-admin.github.io/PioneerASO/ja/">
+<link rel="alternate" hreflang="x-default" href="https://cpe-group-admin.github.io/PioneerASO/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PioneerASO">
+<meta property="og:title" content="PioneerASO：App Store キーワードを追う Mac アプリ">
+<meta property="og:description" content="App Store のキーワードの順位、人気度、難易度を Mac で記録し、新しいキーワード探しやメタデータの作成に役立てるツールです。現在開発中で、まだダウンロードできません。">
+<meta property="og:url" content="https://cpe-group-admin.github.io/PioneerASO/ja/">
+<meta property="og:image" content="https://cpe-group-admin.github.io/PioneerASO/assets/og-ja.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#eff4fa">
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/icon-32.png">
+<link rel="apple-touch-icon" href="../assets/icon-180.png">
+<link rel="stylesheet" href="../assets/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "name": "PioneerASO", "applicationCategory": "DeveloperApplication", "operatingSystem": "macOS 13", "url": "https://cpe-group-admin.github.io/PioneerASO/ja/", "description": "App Store のキーワードの順位、人気度、難易度を Mac で記録し、新しいキーワード探しやメタデータの作成に役立てるツールです。現在開発中で、まだダウンロードできません。", "inLanguage": ["en", "zh-Hans", "ja"], "releaseNotes": "開発中。まだダウンロードできません"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "いまダウンロードできますか？", "acceptedAnswer": {"@type": "Answer", "text": "まだできません。PioneerASO は開発中です。このページでは、どんなツールか、どこまでできているかを紹介しています。"}}, {"@type": "Question", "name": "有料ですか？", "acceptedAnswer": {"@type": "Answer", "text": "まだ決まっていません。決まりしだい、価格と条件をこのページに掲載します。"}}, {"@type": "Question", "name": "順位はどこから取得しますか？", "acceptedAnswer": {"@type": "Answer", "text": "Apple が公開している検索 API から、キーワードごとに最大 200 位まで取得します。iPhone での表示とは異なることがあり、特に 6 位以下や、評価の少ない新しい App で差が出ます。同じキーワードの変化を追うのに向いています。"}}, {"@type": "Question", "name": "Apple Ads のアカウントは必要ですか？", "acceptedAnswer": {"@type": "Answer", "text": "順位、難易度、評価だけなら不要です。人気度を表示するには、ご自身の Apple Ads API の認証情報が必要です。読み取り専用の権限で足り、広告を出す必要はありません。認証情報は Mac のキーチェーンに保存されます。"}}, {"@type": "Question", "name": "難易度はどう計算しますか？", "acceptedAnswer": {"@type": "Answer", "text": "0〜100 で、低いほど上位を狙いやすいことを表します。検索結果トップ 10 の評価件数と、名前にそのキーワードが含まれるかどうかをもとにした、PioneerASO 独自の計算です。Apple のデータではありません。"}}, {"@type": "Question", "name": "Windows 版や iPhone 版はありますか？", "acceptedAnswer": {"@type": "Answer", "text": "ありません。Mac 専用で、Mac App Store での配信も予定していません。"}}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">本文へ移動</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="./"><img src="../assets/icon-180.png" width="32" height="32" alt="">PioneerASO</a>
+<nav aria-label="ページ内"><a href="#data">データ</a><a href="#metadata">メタデータ</a><a href="#mcp">MCP</a><a href="#progress">開発状況</a><a href="#faq">よくある質問</a></nav>
+<div class="langs"><a href=".././" lang="en" hreflang="en">English</a><a href="../zh/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="../ja/" lang="ja" hreflang="ja" aria-current=page>日本語</a></div>
+</div></header>
+<main id="main">
+<div class="hero"><div class="wrap">
+<div class="hero-grid">
+<div>
+<p class="status">開発中。まだダウンロードできません</p>
+<h1><span>いまの順位を知り、</span><span>次に狙う言葉を決める</span></h1>
+<p class="lead">PioneerASO は、個人開発者のための Mac アプリです。各国の App Store でのキーワードの順位を記録し、新しいキーワード探しと、名前・サブタイトル・キーワードの見直しを助けます。</p>
+<div class="acts"><a class="btn main" href="#progress">開発状況を見る</a><a class="btn" href="mailto:cpe.info@icloud.com?subject=PioneerASO">メールで連絡</a></div>
+<p class="req">macOS 13 以降、Apple シリコンと Intel に対応。日本語、英語、簡体字中国語で使えます。</p>
+</div>
+<svg class="trail" viewBox="0 0 760 430" role="img" aria-label="イメージ図：あるキーワードの順位が 200 位付近から、圏外の期間を経て 4 位まで上がる様子">
+<g class="grid"><path d="M56 40H760M56 150H760M56 227H760M56 370H760"/></g>
+<text x="0" y="45">#1</text><text x="0" y="155">#10</text><text x="0" y="232">#50</text><text x="0" y="375">#200</text>
+<path class="mark" d="M410 60V370"/><text class="mk" x="420" y="345">キーワードを更新</text>
+<path class="path" pathLength="1" d="M70 352H110V322H164"/>
+<text x="176" y="400">圏外</text>
+<path class="path p2" pathLength="1" d="M236 300H300V236H356V252H410V196H480V150H540V164H590V123H650V106H726"/>
+<text class="end" x="690" y="88">#4</text>
+</svg>
+</div>
+<div class="win" role="img" aria-label="PioneerASO のメイン画面のイメージ：左に App、中央にキーワードの表、右に選んだキーワードの順位の履歴と検索結果">
+<div class="side"><div class="dots"><i></i><i></i><i></i></div><b>自分の App</b><span class="on">サンプル App</span><b>競合</b><span>競合 A</span><span>競合 B</span><b>ツール</b><span>ストア検索</span><span>人気の検索語</span></div>
+<div><div class="tabs"><span class=on>キーワード</span><span>評価</span><span>候補を探す</span><span>メタデータ</span><span>トラフィック</span></div>
+<table><thead><tr><th class="hs"></th><th>キーワード</th><th class="hm">国</th><th>順位</th><th class="hs">変動</th><th>人気度</th><th class="hs">難易度</th></tr></thead><tbody><tr class=sel><td class="hs"><span class="star">★</span></td><td>packing list</td><td class="hm"><span class="cc t0">🇺🇸 アメリカ</span></td><td class="num">7</td><td class="num hs"><span class="g">↑5</span></td><td><span class="score num g">61<span class="bar"><i style="--c:var(--red);--f:100%"></i><i style="--c:var(--orange);--f:100%"></i><i style="--c:var(--green);--f:2%"></i></span></span></td><td class="hs"><span class="score num o">44<span class="bar"><i style="--c:var(--green);--f:100%"></i><i style="--c:var(--orange);--f:47%"></i><i style="--c:var(--red);--f:0%"></i></span></span></td></tr><tr><td class="hs"><span class="star">★</span></td><td>travel checklist</td><td class="hm"><span class="cc t0">🇺🇸 アメリカ</span></td><td class="num">18</td><td class="num hs"><span class="g">↑3</span></td><td><span class="score num o">47<span class="bar"><i style="--c:var(--red);--f:100%"></i><i style="--c:var(--orange);--f:57%"></i><i style="--c:var(--green);--f:0%"></i></span></span></td><td class="hs"><span class="score num o">52<span class="bar"><i style="--c:var(--green);--f:100%"></i><i style="--c:var(--orange);--f:73%"></i><i style="--c:var(--red);--f:0%"></i></span></span></td></tr><tr><td class="hs"><span class="star">★</span></td><td>持ち物リスト</td><td class="hm"><span class="cc t1">🇯🇵 日本</span></td><td class="num">9</td><td class="num hs"><span class="g">↑6</span></td><td><span class="score num o">58<span class="bar"><i style="--c:var(--red);--f:100%"></i><i style="--c:var(--orange);--f:93%"></i><i style="--c:var(--green);--f:0%"></i></span></span></td><td class="hs"><span class="score num o">41<span class="bar"><i style="--c:var(--green);--f:100%"></i><i style="--c:var(--orange);--f:37%"></i><i style="--c:var(--red);--f:0%"></i></span></span></td></tr><tr><td class="hs"><span class="star off">☆</span></td><td>packliste</td><td class="hm"><span class="cc t1">🇩🇪 ドイツ</span></td><td class="num">6</td><td class="num hs"><span class="g">↑1</span></td><td><span class="score num o">49<span class="bar"><i style="--c:var(--red);--f:100%"></i><i style="--c:var(--orange);--f:63%"></i><i style="--c:var(--green);--f:0%"></i></span></span></td><td class="hs"><span class="score num o">36<span class="bar"><i style="--c:var(--green);--f:100%"></i><i style="--c:var(--orange);--f:20%"></i><i style="--c:var(--red);--f:0%"></i></span></span></td></tr><tr><td class="hs"><span class="star off">☆</span></td><td>trip planner offline</td><td class="hm"><span class="cc t1">🇬🇧 イギリス</span></td><td class="num">4</td><td class="num hs">0</td><td><span class="mut">データなし</span></td><td class="hs"><span class="score num g">29<span class="bar"><i style="--c:var(--green);--f:97%"></i><i style="--c:var(--orange);--f:0%"></i><i style="--c:var(--red);--f:0%"></i></span></span></td></tr><tr><td class="hs"><span class="star off">☆</span></td><td>packing list</td><td class="hm"><span class="cc t1">🇦🇺 オーストラリア</span></td><td class="num">11</td><td class="num hs"><span class="r">↓2</span></td><td><span class="score num o">52<span class="bar"><i style="--c:var(--red);--f:100%"></i><i style="--c:var(--orange);--f:73%"></i><i style="--c:var(--green);--f:0%"></i></span></span></td><td class="hs"><span class="score num o">38<span class="bar"><i style="--c:var(--green);--f:100%"></i><i style="--c:var(--orange);--f:27%"></i><i style="--c:var(--red);--f:0%"></i></span></span></td></tr><tr><td class="hs"><span class="star off">☆</span></td><td>lista de viaje</td><td class="hm"><span class="cc t2">🇲🇽 メキシコ</span></td><td class="num">13</td><td class="num hs"><span class="g">↑2</span></td><td><span class="mut">データなし</span></td><td class="hs"><span class="score num g">24<span class="bar"><i style="--c:var(--green);--f:80%"></i><i style="--c:var(--orange);--f:0%"></i><i style="--c:var(--red);--f:0%"></i></span></span></td></tr><tr><td class="hs"><span class="star off">☆</span></td><td>luggage list</td><td class="hm"><span class="cc t0">🇺🇸 アメリカ</span></td><td class="num">圏外</td><td class="num hs">—</td><td><span class="mut">データなし</span></td><td class="hs"><span class="score num o">31<span class="bar"><i style="--c:var(--green);--f:100%"></i><i style="--c:var(--orange);--f:3%"></i><i style="--c:var(--red);--f:0%"></i></span></span></td></tr></tbody></table></div>
+<div class="det"><strong>packing list</strong><span class="cc t0">🇺🇸 アメリカ</span>
+<h4>順位の履歴</h4>
+<svg viewBox="0 0 240 92"><path d="M0 12H240M0 78H240" stroke="#d5deea" fill="none"/><path d="M4 74H34V66H62V70H88V52H120V44H150V48H176V30H208V24H236" fill="none" stroke="#007aff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<h4>検索結果トップ 10</h4><ul><li><i>1</i>競合 A</li><li><i>2</i>競合 C</li><li><i>3</i>競合 D</li></ul></div>
+</div>
+</div></div>
+<div class="under"><p class="wrap fine">このページの画面は、実際の画面をもとに描いたイメージです。App と数値は架空のもので、正式版とは異なる場合があります。</p></div>
+
+<section id="data"><div class="wrap two">
+<div><h2><span class="ph">わかることも、</span><span class="ph">わからないことも、</span><span class="ph">はっきりと</span></h2><p class="lead">人気度は、Apple Ads の公式週次レポートの値です。ご自身の Apple Ads API の認証情報を使って取得します。Apple が公開しているのは一部の検索語だけなので、数値の出どころをいつでも確かめられるようにしています。</p></div>
+<ul class="ledger">
+<li><span class="big num g">61</span><div><h3>公式の人気度</h3><p>その国の最新の週次レポートに載っている検索語です。Apple が公開したスコアを、対象の週とともに表示します。</p></div></li>
+<li><span class="big num o">≤ 39</span><div><h3>推定の人気度</h3><p>以前は載っていて、最新のレポートにはない検索語です。最後の公式スコアを、その国の現在の最低スコアを上限として表示します。実測値ではなく上限の目安で、設定でオフにできます。</p></div></li>
+<li><span class="big txt mut">データなし</span><div><h3>信頼できるデータなし</h3><p>Apple が一度も公開していなければ、そのまま「データなし」と表示します。検索されていないという意味ではありません。順位と難易度で判断します。</p></div></li>
+</ul>
+</div></section>
+
+<section id="metadata" class="edit"><div class="wrap">
+<h2><span class="ph">書きながら、</span><span class="ph">足りない言葉がわかる</span></h2><p class="lead">「メタデータ」で名前、サブタイトル、キーワードを書くと、文字数を数え、追跡中のキーワードと照らし合わせます。ここで試せます。</p>
+<div class="desk" data-desk data-ok="カバー済み" data-missing="不足：" data-sep="、">
+<div><div class="field"><label for="f0"><span>名前</span><output for="f0"></output></label><input id="f0" data-limit="30" value="持ち物リスト - 旅行の荷造り" autocomplete="off" spellcheck="false"></div><div class="field"><label for="f1"><span>サブタイトル</span><output for="f1"></output></label><input id="f1" data-limit="30" value="忘れ物を防ぐチェックリスト" autocomplete="off" spellcheck="false"></div><div class="field"><label for="f2"><span>キーワード</span><output for="f2"></output></label><input id="f2" data-limit="100" value="出張,しおり,準備,パッキング,修学旅行" autocomplete="off" spellcheck="false"></div><p class="fine">キーワードに「キャンプ」を足してみてください。App では、国ごとに検索対象となる言語の一覧や、変更前後の比較も見られます。カバーしていても、順位がつくとは限りません。</p></div>
+<div class="cov"><h3><span>カバー状況</span><span class="num" data-total></span></h3><ul aria-live="polite"><li data-parts="持ち物|リスト"><span>持ち物 リスト</span><span></span></li><li data-parts="旅行|持ち物"><span>旅行 持ち物</span><span></span></li><li data-parts="出張|準備"><span>出張 準備</span><span></span></li><li data-parts="旅行|しおり"><span>旅行 しおり</span><span></span></li><li data-parts="キャンプ|持ち物"><span>キャンプ 持ち物</span><span></span></li><li data-parts="キャンプ|道具"><span>キャンプ 道具</span><span></span></li></ul></div>
+</div></div></section>
+
+<section><div class="wrap">
+<h2><span class="ph">新しいキーワードの</span><span class="ph">探し方は 4 つ</span></h2><p class="lead">まず候補を一覧で表示します。チェックを付けるまで追跡には加わりません。</p>
+<ul class="src"><li><h3>上位 App の名前</h3><p>検索結果トップ 10 の App の名前を語句に分け、使っている App の数が多い順に並べます。</p></li><li><h3>単語の組み合わせ</h3><p>入力した単語を 2 つずつ、両方の順序で組み合わせます。日本語と中国語では、スペースなしの形も候補にします。</p></li><li><h3>メタデータの組み合わせ</h3><p>保存した名前、サブタイトル、キーワードから、すでに検索対象になっていそうなロングテールの語句を作ります。</p></li><li><h3>Apple のおすすめ</h3><p>Apple Ads が提案するキーワードを、参考スコアとともに取得します。</p></li></ul>
+</div></section>
+
+<section class="world"><div class="wrap">
+<h2><span class="ph">175 の国と地域を、</span><span class="ph">重要な順に</span></h2><p class="lead">市場を 5 段階に分け、App 全体で色分けして表示します。段階の名前、色、含める国は変更できます。</p>
+<ul class="tiers"><li class="t0"><b>T0</b><small>アメリカ</small></li><li class="t1"><b>T1</b><small>日本、韓国、ドイツ、オーストラリアなど 25</small></li><li class="t2"><b>T2</b><small>スペイン、イタリア、ポルトガルなど 36</small></li><li class="t3"><b>T3</b><small>タイ、トルコ、マレーシアなど 43</small></li><li class="t4"><b>T4</b><small>インドネシア、ベトナム、インドなど 70</small></li></ul>
+</div></section>
+
+<section id="mcp" class="mcp"><div class="wrap two">
+<div><h2><span class="ph">AI アシスタントが、</span><span class="ph">データを直接読める</span></h2><p class="lead">PioneerASO には MCP サーバーが入っています。Claude Code など MCP 対応のツールから、順位の確認、タグの整理、メタデータの下書きができます。計算のルールは画面と同じです。</p><ul class="pts"><li>初期設定はオフ。この Mac からの接続だけを、アクセストークンで受け付けます</li><li>キーワードの削除は、プレビューと確認の 2 段階です</li><li>App Store Connect の内容は変更しません</li></ul></div>
+<div class="run"><p class="ask">「日本語のサブタイトルを新しい案に変えたら、30 位以内のどのキーワードを失う？」</p><ol><li><code>keywords_query</code><span>日本、1〜30 位：42 件</span></li><li><code>metadata_query</code><span>日本語の現行の内容と案を読み取り</span></li><li><code>metadata_coverage</code><span>カバー数は変更前 38、変更後 41</span></li></ol><p class="ans">5 件増え、2 件減ります。失うのは「旅行 準備」（12 位）と「出張 リスト」（27 位）です。</p></div>
+</div></section>
+
+<section><div class="wrap">
+<h2><span class="ph">毎日使う機能も、</span><span class="ph">ひととおり</span></h2>
+<ul class="also"><li><h3>順位の履歴</h3><p>キーワードごとに最大 200 位まで記録します。圏外の日は線を途切れさせ、0 とは描きません。</p></li><li><h3>評価</h3><p>各国の平均評価と評価件数を毎日記録し、グラフで表示します。</p></li><li><h3>トラフィック</h3><p>App Store Connect の表示回数やダウンロード数を MCP 経由で読み込み、順位の変動と見比べられます。Apple はキーワード別のダウンロード数を公開していないため、関連は推測として示します。</p></li><li><h3>人気の検索語</h3><p>Apple が公開する人気の検索語を、国とカテゴリ別に見られます。過去の週にも戻れます。</p></li><li><h3>順位の自動更新</h3><p>スター付きと 30 位以内は毎日、そのほかは週 1 回更新します。頻度と時間帯は変更できます。</p></li><li><h3>データは手元に</h3><p>アカウント登録は不要です。追跡データは Mac に保存され、CSV への書き出しや全体のバックアップもできます。</p></li></ul>
+</div></section>
+
+<section id="progress" class="prog"><div class="wrap">
+<h2>現在の開発状況</h2><p class="lead">いまは開発者自身が毎日使っています。公開時期は未定です。決まりしだい、このページでお知らせします。</p>
+<div class="road"><div style="--c:var(--green)"><h3>使える機能</h3><ul><li>順位、人気度、難易度とその履歴</li><li>候補探し、人気の検索語、ストア検索</li><li>メタデータの下書きと比較</li><li>評価とトラフィック</li><li>MCP サーバー、CSV、バックアップ</li></ul></div><div style="--c:var(--blue)"><h3>進行中</h3><ul><li>長時間の連続更新での安定性</li><li>日々の利用をもとにした操作の改善</li></ul></div><div style="--c:var(--orange)"><h3>公開までに行うこと</h3><ul><li>問題なくインストールできるようにする Apple の公証</li><li>App の自動アップデート</li><li>価格とライセンスの決定</li><li>プライバシーポリシーと利用規約</li></ul></div></div>
+</div></section>
+
+<section id="faq"><div class="wrap faq">
+<div><h2>よくある質問</h2><p class="lead">答えが見つからないとき、ご要望があるときは、メールでお知らせください。<br><a href="mailto:cpe.info@icloud.com?subject=PioneerASO">cpe.info@icloud.com</a></p></div>
+<div><details><summary>いまダウンロードできますか？</summary><p>まだできません。PioneerASO は開発中です。このページでは、どんなツールか、どこまでできているかを紹介しています。</p></details><details><summary>有料ですか？</summary><p>まだ決まっていません。決まりしだい、価格と条件をこのページに掲載します。</p></details><details><summary>順位はどこから取得しますか？</summary><p>Apple が公開している検索 API から、キーワードごとに最大 200 位まで取得します。iPhone での表示とは異なることがあり、特に 6 位以下や、評価の少ない新しい App で差が出ます。同じキーワードの変化を追うのに向いています。</p></details><details><summary>Apple Ads のアカウントは必要ですか？</summary><p>順位、難易度、評価だけなら不要です。人気度を表示するには、ご自身の Apple Ads API の認証情報が必要です。読み取り専用の権限で足り、広告を出す必要はありません。認証情報は Mac のキーチェーンに保存されます。</p></details><details><summary>難易度はどう計算しますか？</summary><p>0〜100 で、低いほど上位を狙いやすいことを表します。検索結果トップ 10 の評価件数と、名前にそのキーワードが含まれるかどうかをもとにした、PioneerASO 独自の計算です。Apple のデータではありません。</p></details><details><summary>Windows 版や iPhone 版はありますか？</summary><p>ありません。Mac 専用で、Mac App Store での配信も予定していません。</p></details></div>
+</div></section>
+</main>
+<footer><div class="wrap fine"><p>PioneerASO は独立して開発されたツールです。Apple Inc. との提携関係はなく、同社の承認を受けたものでもありません。Apple、App Store、Apple Ads、iPhone、Mac、macOS は Apple Inc. の商標です。Claude は Anthropic の商標です。</p><p>このサイトでは Cookie、アクセス解析、広告を使用していません。GitHub Pages で公開しているため、GitHub が訪問者の IP アドレスを記録する場合があります。</p><p>© 2026 PioneerASO</p></div></footer>
+<script src="../assets/site.js" defer></script>
+</body>
+</html>

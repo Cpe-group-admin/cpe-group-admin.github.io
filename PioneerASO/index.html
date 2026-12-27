@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PioneerASO: App Store keyword tool for Mac</title>
+<meta name="description" content="Track App Store keyword rank, popularity, and difficulty on your Mac, find new keywords, and draft your name, subtitle, and keyword field. In development, not yet available.">
+<link rel="canonical" href="https://cpe-group-admin.github.io/PioneerASO/">
+<link rel="alternate" hreflang="en" href="https://cpe-group-admin.github.io/PioneerASO/">
+<link rel="alternate" hreflang="zh-Hans" href="https://cpe-group-admin.github.io/PioneerASO/zh/">
+<link rel="alternate" hreflang="ja" href="https://cpe-group-admin.github.io/PioneerASO/ja/">
+<link rel="alternate" hreflang="x-default" href="https://cpe-group-admin.github.io/PioneerASO/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PioneerASO">
+<meta property="og:title" content="PioneerASO: App Store keyword tool for Mac">
+<meta property="og:description" content="Track App Store keyword rank, popularity, and difficulty on your Mac, find new keywords, and draft your name, subtitle, and keyword field. In development, not yet available.">
+<meta property="og:url" content="https://cpe-group-admin.github.io/PioneerASO/">
+<meta property="og:image" content="https://cpe-group-admin.github.io/PioneerASO/assets/og-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#eff4fa">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/icon-32.png">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="stylesheet" href="assets/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "name": "PioneerASO", "applicationCategory": "DeveloperApplication", "operatingSystem": "macOS 13", "url": "https://cpe-group-admin.github.io/PioneerASO/", "description": "Track App Store keyword rank, popularity, and difficulty on your Mac, find new keywords, and draft your name, subtitle, and keyword field. In development, not yet available.", "inLanguage": ["en", "zh-Hans", "ja"], "releaseNotes": "In development. Not available to download yet"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can I download it now?", "acceptedAnswer": {"@type": "Answer", "text": "Not yet. PioneerASO is still in development. For now, this page explains what it is and how far along it is."}}, {"@type": "Question", "name": "Will it cost money?", "acceptedAnswer": {"@type": "Answer", "text": "That hasn’t been decided. The price and terms will be on this page once they are."}}, {"@type": "Question", "name": "Where do the ranks come from?", "acceptedAnswer": {"@type": "Answer", "text": "From Apple’s public search API, up to 200 results per keyword. They can differ from what you see on an iPhone, especially below the top 5 and for new apps with few ratings. They’re best for following one keyword over time."}}, {"@type": "Question", "name": "Do I need an Apple Ads account?", "acceptedAnswer": {"@type": "Answer", "text": "Not for ranks, difficulty, or ratings. To see popularity, you need your own Apple Ads API credentials. Read-only access is enough, and you don’t have to run ads. Credentials are kept in the keychain on your Mac."}}, {"@type": "Question", "name": "How is difficulty calculated?", "acceptedAnswer": {"@type": "Answer", "text": "It’s a score from 0 to 100, and lower is easier. It’s based on the rating counts of the top 10 results and whether their names contain the keyword. The formula is PioneerASO’s own, not Apple data."}}, {"@type": "Question", "name": "Is there a Windows or iPhone version?", "acceptedAnswer": {"@type": "Answer", "text": "No. PioneerASO is only for Mac, and won’t be on the Mac App Store."}}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="./"><img src="assets/icon-180.png" width="32" height="32" alt="">PioneerASO</a>
+<nav aria-label="Page"><a href="#data">Data</a><a href="#metadata">Metadata</a><a href="#mcp">MCP</a><a href="#progress">Progress</a><a href="#faq">FAQ</a></nav>
+<div class="langs"><a href="./" lang="en" hreflang="en" aria-current=page>English</a><a href="zh/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="ja/" lang="ja" hreflang="ja">日本語</a></div>
+</div></header>
+<main id="main">
+<div class="hero"><div class="wrap">
+<div class="hero-grid">
+<div>
+<p class="status">In development. Not available to download yet</p>
+<h1><span>See where you rank.</span><span>Pick what to chase next.</span></h1>
+<p class="lead">PioneerASO is a Mac tool for indie developers. It records how each keyword ranks on the App Store in every country you follow, helps you find new ones, and lets you draft better metadata.</p>
+<div class="acts"><a class="btn main" href="#progress">See the progress</a><a class="btn" href="mailto:cpe.info@icloud.com?subject=PioneerASO">Write to us</a></div>
+<p class="req">For macOS 13 or later, on Apple silicon and Intel. In English, Simplified Chinese, and Japanese.</p>
+</div>
+<svg class="trail" viewBox="0 0 760 430" role="img" aria-label="Illustration: a keyword climbs from around rank 200, through a stretch of not being ranked, to rank 4">
+<g class="grid"><path d="M56 40H760M56 150H760M56 227H760M56 370H760"/></g>
+<text x="0" y="45">#1</text><text x="0" y="155">#10</text><text x="0" y="232">#50</text><text x="0" y="375">#200</text>
+<path class="mark" d="M410 60V370"/><text class="mk" x="420" y="345">Keywords updated</text>
+<path class="path" pathLength="1" d="M70 352H110V322H164"/>
+<text x="176" y="400">Not ranked</text>
+<path class="path p2" pathLength="1" d="M236 300H300V236H356V252H410V196H480V150H540V164H590V123H650V106H726"/>
+<text class="end" x="690" y="88">#4</text>
+</svg>
+</div>
+<div class="win" role="img" aria-label="Illustration of the PioneerASO main window: apps on the left, the keyword table in the middle, and rank history with top results on the right">
+<div class="side"><div class="dots"><i></i><i></i><i></i></div><b>My Apps</b><span class="on">Sample App</span><b>Competitors</b><span>Rival A</span><span>Rival B</span><b>Tools</b><span>Store Search</span><span>Top Search Terms</span></div>
+<div><div class="tabs"><span class=on>Keywords</span><span>Ratings</span><span>Ideas</span><span>Metadata</span><span>Traffic</span></div>
+<table><thead><tr><th class="hs"></th><th>Keyword</th><th class="hm">Country</th><th>Rank</th><th class="hs">Change</th><th>Popularity</th><th class="hs">Difficulty</th></tr></thead><tbody><tr class=sel><td class="hs"><span class="star">★</span></td><td>packing list</td><td class="hm"><span class="cc t0">🇺🇸 United States</span></td><td class="num">7</td><td class="num hs"><span class="g">↑5</span></td><td><span class="score num g">61<span class="bar"><i style="--c:var(--red);--f:100%"></i><i style="--c:var(--orange);--f:100%"></i><i style="--c:var(--green);--f:2%"></i></span></span></td><td class="hs"><span class="score num o">44<span class="bar"><i style="--c:var(--green);--f:100%"></i><i style="--c:var(--orange);--f:47%"></i><i style="--c:var(--red);--f:0%"></i></span></span></td></tr><tr><td class="hs"><span class="star">★</span></td><td>travel checklist</td><td class="hm"><span class="cc t0">🇺🇸 United States</span></td><td class="num">18</td><td class="num hs"><span class="g">↑3</span></td><td><span class="score num o">47<span class="bar"><i style="--c:var(--red);--f:100%"></i><i style="--c:var(--orange);--f:57%"></i><i style="--c:var(--green);--f:0%"></i></span></span></td><td class="hs"><span class="score num o">52<span class="bar"><i style="--c:var(--green);--f:100%"></i><i style="--c:var(--orange);--f:73%"></i><i style="--c:var(--red);--f:0%"></i></span></span></td></tr><tr><td class="hs"><span class="star">★</span></td><td>持ち物リスト</td><td class="hm"><span class="cc t1">🇯🇵 Japan</span></td><td class="num">9</td><td class="num hs"><span class="g">↑6</span></td><td><span class="score num o">58<span class="bar"><i style="--c:var(--red);--f:100%"></i><i style="--c:var(--orange);--f:93%"></i><i style="--c:var(--green);--f:0%"></i></span></span></td><td class="hs"><span class="score num o">41<span class="bar"><i style="--c:var(--green);--f:100%"></i><i style="--c:var(--orange);--f:37%"></i><i style="--c:var(--red);--f:0%"></i></span></span></td></tr><tr><td class="hs"><span class="star off">☆</span></td><td>packliste</td><td class="hm"><span class="cc t1">🇩🇪 Germany</span></td><td class="num">6</td><td class="num hs"><span class="g">↑1</span></td><td><span class="score num o">49<span class="bar"><i style="--c:var(--red);--f:100%"></i><i style="--c:var(--orange);--f:63%"></i><i style="--c:var(--green);--f:0%"></i></span></span></td><td class="hs"><span class="score num o">36<span class="bar"><i style="--c:var(--green);--f:100%"></i><i style="--c:var(--orange);--f:20%"></i><i style="--c:var(--red);--f:0%"></i></span></span></td></tr><tr><td class="hs"><span class="star off">☆</span></td><td>trip planner offline</td><td class="hm"><span class="cc t1">🇬🇧 United Kingdom</span></td><td class="num">4</td><td class="num hs">0</td><td><span class="mut">No data</span></td><td class="hs"><span class="score num g">29<span class="bar"><i style="--c:var(--green);--f:97%"></i><i style="--c:var(--orange);--f:0%"></i><i style="--c:var(--red);--f:0%"></i></span></span></td></tr><tr><td class="hs"><span class="star off">☆</span></td><td>packing list</td><td class="hm"><span class="cc t1">🇦🇺 Australia</span></td><td class="num">11</td><td class="num hs"><span class="r">↓2</span></td><td><span class="score num o">52<span class="bar"><i style="--c:var(--red);--f:100%"></i><i style="--c:var(--orange);--f:73%"></i><i style="--c:var(--green);--f:0%"></i></span></span></td><td class="hs"><span class="score num o">38<span class="bar"><i style="--c:var(--green);--f:100%"></i><i style="--c:var(--orange);--f:27%"></i><i style="--c:var(--red);--f:0%"></i></span></span></td></tr><tr><td class="hs"><span class="star off">☆</span></td><td>lista de viaje</td><td class="hm"><span class="cc t2">🇲🇽 Mexico</span></td><td class="num">13</td><td class="num hs"><span class="g">↑2</span></td><td><span class="mut">No data</span></td><td class="hs"><span class="score num g">24<span class="bar"><i style="--c:var(--green);--f:80%"></i><i style="--c:var(--orange);--f:0%"></i><i style="--c:var(--red);--f:0%"></i></span></span></td></tr><tr><td class="hs"><span class="star off">☆</span></td><td>luggage list</td><td class="hm"><span class="cc t0">🇺🇸 United States</span></td><td class="num">Not ranked</td><td class="num hs">—</td><td><span class="mut">No data</span></td><td class="hs"><span class="score num o">31<span class="bar"><i style="--c:var(--green);--f:100%"></i><i style="--c:var(--orange);--f:3%"></i><i style="--c:var(--red);--f:0%"></i></span></span></td></tr></tbody></table></div>
+<div class="det"><strong>packing list</strong><span class="cc t0">🇺🇸 United States</span>
+<h4>Ranking History</h4>
+<svg viewBox="0 0 240 92"><path d="M0 12H240M0 78H240" stroke="#d5deea" fill="none"/><path d="M4 74H34V66H62V70H88V52H120V44H150V48H176V30H208V24H236" fill="none" stroke="#007aff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<h4>Top 10 Results</h4><ul><li><i>1</i>Rival A</li><li><i>2</i>Rival C</li><li><i>3</i>Rival D</li></ul></div>
+</div>
+</div></div>
+<div class="under"><p class="wrap fine">The screens on this page are illustrations based on the real interface. The apps and numbers are made up, and the released version may differ.</p></div>
+
+<section id="data"><div class="wrap two">
+<div><h2>Clear about what’s known, and what isn’t</h2><p class="lead">Popularity comes from Apple’s official weekly reports in Apple Ads, fetched with your own API credentials. Apple publishes a score for only some search terms, so you can always check where a number came from.</p></div>
+<ul class="ledger">
+<li><span class="big num g">61</span><div><h3>Official popularity</h3><p>The term is in that country’s latest weekly report. You see Apple’s score and the week it belongs to.</p></div></li>
+<li><span class="big num o">≤ 39</span><div><h3>Estimated popularity</h3><p>The term was listed before, but not this week. PioneerASO takes its last official score, capped at the country’s current lowest. It’s an upper bound, not a measurement, and you can turn it off.</p></div></li>
+<li><span class="big txt mut">No data</span><div><h3>No reliable data</h3><p>Apple has never published a score, so the cell says so. That doesn’t mean nobody searches for it. Judge by rank and difficulty instead.</p></div></li>
+</ul>
+</div></section>
+
+<section id="metadata" class="edit"><div class="wrap">
+<h2>Watch your keywords take shape as you type</h2><p class="lead">Draft your name, subtitle, and keyword field in Metadata. PioneerASO counts characters and checks the text against the keywords you track. Try it here.</p>
+<div class="desk" data-desk data-ok="Covered" data-missing="Missing: " data-sep=", ">
+<div><div class="field"><label for="f0"><span>Name</span><output for="f0"></output></label><input id="f0" data-limit="30" value="Packing List: Trip Checklist" autocomplete="off" spellcheck="false"></div><div class="field"><label for="f1"><span>Subtitle</span><output for="f1"></output></label><input id="f1" data-limit="30" value="Travel planner for every bag" autocomplete="off" spellcheck="false"></div><div class="field"><label for="f2"><span>Keywords</span><output for="f2"></output></label><input id="f2" data-limit="100" value="luggage,suitcase,offline,holiday,vacation" autocomplete="off" spellcheck="false"></div><p class="fine">Try adding “camping” to the keywords. The app also lists the languages indexed in each country and compares your draft with the live text. Coverage doesn’t guarantee a ranking.</p></div>
+<div class="cov"><h3><span>Covered</span><span class="num" data-total></span></h3><ul aria-live="polite"><li data-parts="packing|list"><span>packing list</span><span></span></li><li data-parts="travel|checklist"><span>travel checklist</span><span></span></li><li data-parts="luggage|list"><span>luggage list</span><span></span></li><li data-parts="offline|trip|planner"><span>offline trip planner</span><span></span></li><li data-parts="camping|checklist"><span>camping checklist</span><span></span></li><li data-parts="camping|gear|list"><span>camping gear list</span><span></span></li></ul></div>
+</div></div></section>
+
+<section><div class="wrap">
+<h2>Four places to find new keywords</h2><p class="lead">Ideas are listed first. Nothing is tracked until you check it.</p>
+<ul class="src"><li><h3>Names in Results</h3><p>Splits the names of the top 10 apps into phrases, sorted by how many apps use them.</p></li><li><h3>Combine Words</h3><p>Pairs up the words you enter, in both orders. For Chinese and Japanese, it also lists versions without spaces.</p></li><li><h3>From Metadata</h3><p>Builds long-tail phrases you may already be indexed for, from your saved name, subtitle, and keywords.</p></li><li><h3>Apple Suggestions</h3><p>Gets keyword suggestions from Apple Ads, with a reference score.</p></li></ul>
+</div></section>
+
+<section class="world"><div class="wrap">
+<h2>175 countries and regions, important ones first</h2><p class="lead">Markets are sorted into five tiers and color-coded throughout the app. You can change each tier’s name, color, and countries.</p>
+<ul class="tiers"><li class="t0"><b>T0</b><small>United States</small></li><li class="t1"><b>T1</b><small>25, including Japan, South Korea, Germany, and Australia</small></li><li class="t2"><b>T2</b><small>36, including Spain, Italy, and Portugal</small></li><li class="t3"><b>T3</b><small>43, including Thailand, Türkiye, and Malaysia</small></li><li class="t4"><b>T4</b><small>70, including Indonesia, Vietnam, and India</small></li></ul>
+</div></section>
+
+<section id="mcp" class="mcp"><div class="wrap two">
+<div><h2>Let your AI assistant read the data</h2><p class="lead">PioneerASO has a built-in MCP server. Claude Code and other MCP clients can look up ranks, organize tags, and draft metadata, using the same rules as the app itself.</p><ul class="pts"><li>Off by default. Accepts connections only from this Mac, with an access token</li><li>Deleting keywords takes a preview, then a confirmation</li><li>Never changes anything in App Store Connect</li></ul></div>
+<div class="run"><p class="ask">“If I use the new Japanese subtitle, which top 30 keywords would I lose?”</p><ol><li><code>keywords_query</code><span>Japan, ranks 1–30: 42 keywords</span></li><li><code>metadata_query</code><span>Read the live Japanese text and the draft</span></li><li><code>metadata_coverage</code><span>38 covered before, 41 after</span></li></ol><p class="ans">You’d gain 5 keywords and lose 2: 旅行 準備 (rank 12) and 出張 リスト (rank 27).</p></div>
+</div></section>
+
+<section><div class="wrap">
+<h2>The everyday parts are here too</h2>
+<ul class="also"><li><h3>Rank history</h3><p>Up to the top 200 for each keyword. Days without a rank leave a gap, never a zero.</p></li><li><h3>Ratings</h3><p>Average rating and rating count in each country, recorded daily and shown as charts.</p></li><li><h3>Traffic</h3><p>Import App Store Connect impressions, page views, and downloads through MCP, then compare them with rank changes. Apple doesn’t report downloads per keyword, so links to keywords are marked as estimates.</p></li><li><h3>Top search terms</h3><p>Browse the popular terms Apple publishes, by country and category, including past weeks.</p></li><li><h3>Automatic updates</h3><p>Starred keywords and top 30 ranks update daily, the rest weekly. You choose how often and at what hours.</p></li><li><h3>Your data stays put</h3><p>No account needed. Tracking data is stored on your Mac. Export to CSV or back up everything to one file.</p></li></ul>
+</div></section>
+
+<section id="progress" class="prog"><div class="wrap">
+<h2>Where things stand</h2><p class="lead">The developer uses PioneerASO every day. There’s no release date yet. When there is, you’ll find it here.</p>
+<div class="road"><div style="--c:var(--green)"><h3>Working now</h3><ul><li>Rank, popularity, difficulty, and history</li><li>Ideas, top search terms, and store search</li><li>Metadata drafts and comparison</li><li>Ratings and traffic</li><li>MCP server, CSV, and backups</li></ul></div><div style="--c:var(--blue)"><h3>In progress</h3><ul><li>Reliability over long update runs</li><li>Refinements from daily use</li></ul></div><div style="--c:var(--orange)"><h3>Before release</h3><ul><li>Notarization by Apple, so it installs normally</li><li>Automatic app updates</li><li>Pricing and licensing</li><li>Privacy policy and terms of use</li></ul></div></div>
+</div></section>
+
+<section id="faq"><div class="wrap faq">
+<div><h2>Questions</h2><p class="lead">Didn’t find your answer, or want to tell us what you need? Write to<br><a href="mailto:cpe.info@icloud.com?subject=PioneerASO">cpe.info@icloud.com</a></p></div>
+<div><details><summary>Can I download it now?</summary><p>Not yet. PioneerASO is still in development. For now, this page explains what it is and how far along it is.</p></details><details><summary>Will it cost money?</summary><p>That hasn’t been decided. The price and terms will be on this page once they are.</p></details><details><summary>Where do the ranks come from?</summary><p>From Apple’s public search API, up to 200 results per keyword. They can differ from what you see on an iPhone, especially below the top 5 and for new apps with few ratings. They’re best for following one keyword over time.</p></details><details><summary>Do I need an Apple Ads account?</summary><p>Not for ranks, difficulty, or ratings. To see popularity, you need your own Apple Ads API credentials. Read-only access is enough, and you don’t have to run ads. Credentials are kept in the keychain on your Mac.</p></details><details><summary>How is difficulty calculated?</summary><p>It’s a score from 0 to 100, and lower is easier. It’s based on the rating counts of the top 10 results and whether their names contain the keyword. The formula is PioneerASO’s own, not Apple data.</p></details><details><summary>Is there a Windows or iPhone version?</summary><p>No. PioneerASO is only for Mac, and won’t be on the Mac App Store.</p></details></div>
+</div></section>
+</main>
+<footer><div class="wrap fine"><p>PioneerASO is an independent tool. It is not affiliated with or endorsed by Apple Inc. Apple, App Store, Apple Ads, iPhone, Mac, and macOS are trademarks of Apple Inc. Claude is a trademark of Anthropic.</p><p>This site sets no cookies and has no analytics or ads. It is hosted on GitHub Pages, and GitHub may log visitors’ IP addresses.</p><p>© 2026 PioneerASO</p></div></footer>
+<script src="assets/site.js" defer></script>
+</body>
+</html>

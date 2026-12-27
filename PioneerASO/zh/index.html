@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PioneerASO：Mac 上的 App Store 关键词工具</title>
+<meta name="description" content="在 Mac 上追踪 App Store 关键词的名次、热度与难度，找新词，改名称、副标题与关键词。数据留在自己的电脑里。开发中，尚未开放下载。">
+<link rel="canonical" href="https://cpe-group-admin.github.io/PioneerASO/zh/">
+<link rel="alternate" hreflang="en" href="https://cpe-group-admin.github.io/PioneerASO/">
+<link rel="alternate" hreflang="zh-Hans" href="https://cpe-group-admin.github.io/PioneerASO/zh/">
+<link rel="alternate" hreflang="ja" href="https://cpe-group-admin.github.io/PioneerASO/ja/">
+<link rel="alternate" hreflang="x-default" href="https://cpe-group-admin.github.io/PioneerASO/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PioneerASO">
+<meta property="og:title" content="PioneerASO：Mac 上的 App Store 关键词工具">
+<meta property="og:description" content="在 Mac 上追踪 App Store 关键词的名次、热度与难度，找新词，改名称、副标题与关键词。数据留在自己的电脑里。开发中，尚未开放下载。">
+<meta property="og:url" content="https://cpe-group-admin.github.io/PioneerASO/zh/">
+<meta property="og:image" content="https://cpe-group-admin.github.io/PioneerASO/assets/og-zh.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#eff4fa">
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/icon-32.png">
+<link rel="apple-touch-icon" href="../assets/icon-180.png">
+<link rel="stylesheet" href="../assets/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "name": "PioneerASO", "applicationCategory": "DeveloperApplication", "operatingSystem": "macOS 13", "url": "https://cpe-group-admin.github.io/PioneerASO/zh/", "description": "在 Mac 上追踪 App Store 关键词的名次、热度与难度，找新词，改名称、副标题与关键词。数据留在自己的电脑里。开发中，尚未开放下载。", "inLanguage": ["en", "zh-Hans", "ja"], "releaseNotes": "开发中，尚未开放下载"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "现在可以下载吗？", "acceptedAnswer": {"@type": "Answer", "text": "还不可以。PioneerASO 仍在开发，本页先介绍它是什么、做到了哪里。"}}, {"@type": "Question", "name": "会收费吗？", "acceptedAnswer": {"@type": "Answer", "text": "还没有决定。确定后会在这一页写明价格与条件。"}}, {"@type": "Question", "name": "名次从哪里来？", "acceptedAnswer": {"@type": "Answer", "text": "来自 Apple 公开的搜索接口，每个词最多 200 名。它与 iPhone 上看到的结果可能有出入，尤其是第 6 名以后和评价很少的新 App，所以更适合看同一个词的变化。"}}, {"@type": "Question", "name": "需要 Apple Ads 账号吗？", "acceptedAnswer": {"@type": "Answer", "text": "只看名次、难度和评分不需要。要显示热度，需要你自己的 Apple Ads API 凭证，只读权限即可，不必投放广告。凭证保存在这台 Mac 的钥匙串里。"}}, {"@type": "Question", "name": "难度是怎么算的？", "acceptedAnswer": {"@type": "Answer", "text": "0～100，越低越容易。按搜索结果前 10 名的评价数，以及名称里是否包含这个词来计算，是 PioneerASO 自己的算法，不是 Apple 的数据。"}}, {"@type": "Question", "name": "有 Windows 或 iPhone 版吗？", "acceptedAnswer": {"@type": "Answer", "text": "没有，目前只做 Mac 版，也不在 Mac App Store 上架。"}}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="./"><img src="../assets/icon-180.png" width="32" height="32" alt="">PioneerASO</a>
+<nav aria-label="页面导航"><a href="#data">数据</a><a href="#metadata">文案</a><a href="#mcp">MCP</a><a href="#progress">开发进度</a><a href="#faq">常见问题</a></nav>
+<div class="langs"><a href=".././" lang="en" hreflang="en">English</a><a href="../zh/" lang="zh-Hans" hreflang="zh-Hans" aria-current=page>简体中文</a><a href="../ja/" lang="ja" hreflang="ja">日本語</a></div>
+</div></header>
+<main id="main">
+<div class="hero"><div class="wrap">
+<div class="hero-grid">
+<div>
+<p class="status">开发中，尚未开放下载</p>
+<h1><span>看清现在排第几，</span><span>再决定下一个争哪个词</span></h1>
+<p class="lead">PioneerASO 是给独立开发者用的 Mac 工具。它记录每个关键词在各国 App Store 的名次变化，帮你找到新词，改好名称、副标题与关键词。</p>
+<div class="acts"><a class="btn main" href="#progress">查看开发进度</a><a class="btn" href="mailto:cpe.info@icloud.com?subject=PioneerASO">写信联系</a></div>
+<p class="req">macOS 13 或更高版本，支持 Apple 芯片与 Intel。界面有简体中文、英文、日文。</p>
+</div>
+<svg class="trail" viewBox="0 0 760 430" role="img" aria-label="示意图：一个关键词的名次从第 200 名附近，经过一段未上榜，升到第 4 名">
+<g class="grid"><path d="M56 40H760M56 150H760M56 227H760M56 370H760"/></g>
+<text x="0" y="45">#1</text><text x="0" y="155">#10</text><text x="0" y="232">#50</text><text x="0" y="375">#200</text>
+<path class="mark" d="M410 60V370"/><text class="mk" x="420" y="345">更新了关键词</text>
+<path class="path" pathLength="1" d="M70 352H110V322H164"/>
+<text x="176" y="400">未上榜</text>
+<path class="path p2" pathLength="1" d="M236 300H300V236H356V252H410V196H480V150H540V164H590V123H650V106H726"/>
+<text class="end" x="690" y="88">#4</text>
+</svg>
+</div>
+<div class="win" role="img" aria-label="PioneerASO 主画面示意：左侧是 App，中间是关键词表，右侧是所选关键词的名次曲线与搜索结果">
+<div class="side"><div class="dots"><i></i><i></i><i></i></div><b>我的 App</b><span class="on">示例 App</span><b>竞品</b><span>竞品 A</span><span>竞品 B</span><b>工具</b><span>商店搜索</span><span>热搜词</span></div>
+<div><div class="tabs"><span class=on>关键词</span><span>评分</span><span>找词</span><span>文案</span><span>流量</span></div>
+<table><thead><tr><th class="hs"></th><th>关键词</th><th class="hm">国家</th><th>排名</th><th class="hs">变化</th><th>热度</th><th class="hs">难度</th></tr></thead><tbody><tr class=sel><td class="hs"><span class="star">★</span></td><td>packing list</td><td class="hm"><span class="cc t0">🇺🇸 美国</span></td><td class="num">7</td><td class="num hs"><span class="g">↑5</span></td><td><span class="score num g">61<span class="bar"><i style="--c:var(--red);--f:100%"></i><i style="--c:var(--orange);--f:100%"></i><i style="--c:var(--green);--f:2%"></i></span></span></td><td class="hs"><span class="score num o">44<span class="bar"><i style="--c:var(--green);--f:100%"></i><i style="--c:var(--orange);--f:47%"></i><i style="--c:var(--red);--f:0%"></i></span></span></td></tr><tr><td class="hs"><span class="star">★</span></td><td>travel checklist</td><td class="hm"><span class="cc t0">🇺🇸 美国</span></td><td class="num">18</td><td class="num hs"><span class="g">↑3</span></td><td><span class="score num o">47<span class="bar"><i style="--c:var(--red);--f:100%"></i><i style="--c:var(--orange);--f:57%"></i><i style="--c:var(--green);--f:0%"></i></span></span></td><td class="hs"><span class="score num o">52<span class="bar"><i style="--c:var(--green);--f:100%"></i><i style="--c:var(--orange);--f:73%"></i><i style="--c:var(--red);--f:0%"></i></span></span></td></tr><tr><td class="hs"><span class="star">★</span></td><td>持ち物リスト</td><td class="hm"><span class="cc t1">🇯🇵 日本</span></td><td class="num">9</td><td class="num hs"><span class="g">↑6</span></td><td><span class="score num o">58<span class="bar"><i style="--c:var(--red);--f:100%"></i><i style="--c:var(--orange);--f:93%"></i><i style="--c:var(--green);--f:0%"></i></span></span></td><td class="hs"><span class="score num o">41<span class="bar"><i style="--c:var(--green);--f:100%"></i><i style="--c:var(--orange);--f:37%"></i><i style="--c:var(--red);--f:0%"></i></span></span></td></tr><tr><td class="hs"><span class="star off">☆</span></td><td>packliste</td><td class="hm"><span class="cc t1">🇩🇪 德国</span></td><td class="num">6</td><td class="num hs"><span class="g">↑1</span></td><td><span class="score num o">49<span class="bar"><i style="--c:var(--red);--f:100%"></i><i style="--c:var(--orange);--f:63%"></i><i style="--c:var(--green);--f:0%"></i></span></span></td><td class="hs"><span class="score num o">36<span class="bar"><i style="--c:var(--green);--f:100%"></i><i style="--c:var(--orange);--f:20%"></i><i style="--c:var(--red);--f:0%"></i></span></span></td></tr><tr><td class="hs"><span class="star off">☆</span></td><td>trip planner offline</td><td class="hm"><span class="cc t1">🇬🇧 英国</span></td><td class="num">4</td><td class="num hs">0</td><td><span class="mut">无可靠数据</span></td><td class="hs"><span class="score num g">29<span class="bar"><i style="--c:var(--green);--f:97%"></i><i style="--c:var(--orange);--f:0%"></i><i style="--c:var(--red);--f:0%"></i></span></span></td></tr><tr><td class="hs"><span class="star off">☆</span></td><td>packing list</td><td class="hm"><span class="cc t1">🇦🇺 澳大利亚</span></td><td class="num">11</td><td class="num hs"><span class="r">↓2</span></td><td><span class="score num o">52<span class="bar"><i style="--c:var(--red);--f:100%"></i><i style="--c:var(--orange);--f:73%"></i><i style="--c:var(--green);--f:0%"></i></span></span></td><td class="hs"><span class="score num o">38<span class="bar"><i style="--c:var(--green);--f:100%"></i><i style="--c:var(--orange);--f:27%"></i><i style="--c:var(--red);--f:0%"></i></span></span></td></tr><tr><td class="hs"><span class="star off">☆</span></td><td>lista de viaje</td><td class="hm"><span class="cc t2">🇲🇽 墨西哥</span></td><td class="num">13</td><td class="num hs"><span class="g">↑2</span></td><td><span class="mut">无可靠数据</span></td><td class="hs"><span class="score num g">24<span class="bar"><i style="--c:var(--green);--f:80%"></i><i style="--c:var(--orange);--f:0%"></i><i style="--c:var(--red);--f:0%"></i></span></span></td></tr><tr><td class="hs"><span class="star off">☆</span></td><td>luggage list</td><td class="hm"><span class="cc t0">🇺🇸 美国</span></td><td class="num">未上榜</td><td class="num hs">—</td><td><span class="mut">无可靠数据</span></td><td class="hs"><span class="score num o">31<span class="bar"><i style="--c:var(--green);--f:100%"></i><i style="--c:var(--orange);--f:3%"></i><i style="--c:var(--red);--f:0%"></i></span></span></td></tr></tbody></table></div>
+<div class="det"><strong>packing list</strong><span class="cc t0">🇺🇸 美国</span>
+<h4>排名历史</h4>
+<svg viewBox="0 0 240 92"><path d="M0 12H240M0 78H240" stroke="#d5deea" fill="none"/><path d="M4 74H34V66H62V70H88V52H120V44H150V48H176V30H208V24H236" fill="none" stroke="#007aff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<h4>搜索结果前 10 名</h4><ul><li><i>1</i>竞品 A</li><li><i>2</i>竞品 C</li><li><i>3</i>竞品 D</li></ul></div>
+</div>
+</div></div>
+<div class="under"><p class="wrap fine">本页的画面是按实际界面绘制的示意图，App 与数字均为虚构。正式版可能与此不同。</p></div>
+
+<section id="data"><div class="wrap two">
+<div><h2><span class="ph">知道的写清楚，</span><span class="ph">不知道的也写清楚</span></h2><p class="lead">热度来自 Apple Ads 的官方周报，用你自己的 Apple Ads API 凭证取得。Apple 只公布一部分搜索词的热度，所以每个数字都能查到来自哪里。</p></div>
+<ul class="ledger">
+<li><span class="big num g">61</span><div><h3>官方热度</h3><p>这个词在该国最新一期的周报里，直接显示 Apple 公布的分数，并标明是哪一周。</p></div></li>
+<li><span class="big num o">≤ 39</span><div><h3>估算的热度</h3><p>以前上过榜、这一期没有。取最近一次的官方分数，但不高于该国现在的最低分。这是上限，不是测量值，可以在设置里关闭。</p></div></li>
+<li><span class="big txt mut">无可靠数据</span><div><h3>没有可靠数据</h3><p>Apple 没有公布过，就照实留空。没有数据不等于没有人搜，这时看名次与难度来判断。</p></div></li>
+</ul>
+</div></section>
+
+<section id="metadata" class="edit"><div class="wrap">
+<h2><span class="ph">边写边看，</span><span class="ph">哪些词还组不成</span></h2><p class="lead">在「文案」里写名称、副标题和关键词，PioneerASO 会数字符，并对照你追踪的词。下面可以直接试写。</p>
+<div class="desk" data-desk data-ok="能组成" data-missing="还缺：" data-sep="、">
+<div><div class="field"><label for="f0"><span>名称</span><output for="f0"></output></label><input id="f0" data-limit="30" value="行李清单 - 旅行打包助手" autocomplete="off" spellcheck="false"></div><div class="field"><label for="f1"><span>副标题</span><output for="f1"></output></label><input id="f1" data-limit="30" value="出行前逐项核对，不再漏带" autocomplete="off" spellcheck="false"></div><div class="field"><label for="f2"><span>关键词</span><output for="f2"></output></label><input id="f2" data-limit="100" value="旅游,出差,行程,度假,待办" autocomplete="off" spellcheck="false"></div><p class="fine">试试在关键词里加上「露营」。App 里还会按国家列出收录的语言，并对比改前与改后。能组成不代表一定会上榜。</p></div>
+<div class="cov"><h3><span>能组成的词</span><span class="num" data-total></span></h3><ul aria-live="polite"><li data-parts="行李|清单"><span>行李 清单</span><span></span></li><li data-parts="旅行|清单"><span>旅行 清单</span><span></span></li><li data-parts="出差|行李"><span>出差 行李</span><span></span></li><li data-parts="度假|行程"><span>度假 行程</span><span></span></li><li data-parts="露营|清单"><span>露营 清单</span><span></span></li><li data-parts="露营|装备"><span>露营 装备</span><span></span></li></ul></div>
+</div></div></section>
+
+<section><div class="wrap">
+<h2>新词从四个地方来</h2><p class="lead">候选先列出来，你勾选之后才加入追踪。</p>
+<ul class="src"><li><h3>上榜 App 名称</h3><p>把搜索结果前 10 名的 App 名称拆成词组，按出现在几个 App 里排列。</p></li><li><h3>组合单词</h3><p>把你给的单词两两组合，两种顺序都列出。中文与日语另外列出不带空格的写法。</p></li><li><h3>文案组合</h3><p>从已保存的名称、副标题和关键词里，组合出可能已被收录的长尾词。</p></li><li><h3>官方推荐</h3><p>取得 Apple Ads 推荐的关键词，附上参考分数。</p></li></ul>
+</div></section>
+
+<section class="world"><div class="wrap">
+<h2><span class="ph">175 个国家和地区，</span><span class="ph">先看重要的</span></h2><p class="lead">国家按市场分为五级，在整个 App 里用颜色标出。每一级的名称、颜色和所含国家都可以改。</p>
+<ul class="tiers"><li class="t0"><b>T0</b><small>美国</small></li><li class="t1"><b>T1</b><small>日本、韩国、德国、澳大利亚等 25 个</small></li><li class="t2"><b>T2</b><small>西班牙、意大利、葡萄牙等 36 个</small></li><li class="t3"><b>T3</b><small>泰国、土耳其、马来西亚等 43 个</small></li><li class="t4"><b>T4</b><small>印度尼西亚、越南、印度等 70 个</small></li></ul>
+</div></section>
+
+<section id="mcp" class="mcp"><div class="wrap two">
+<div><h2><span class="ph">让 AI 助手</span><span class="ph">直接读你的数据</span></h2><p class="lead">PioneerASO 内置 MCP 服务器。Claude Code 等支持 MCP 的工具可以查名次、整理标签、起草文案，用的是与画面相同的规则。</p><ul class="pts"><li>默认关闭，只接受这台 Mac 上的连接，并且要有访问令牌</li><li>删除关键词要先预览，再确认</li><li>不会改动 App Store Connect 里的内容</li></ul></div>
+<div class="run"><p class="ask">「日本的副标题改成新方案，会丢掉哪些前 30 名的词？」</p><ol><li><code>keywords_query</code><span>日本，名次 1～30：42 个词</span></li><li><code>metadata_query</code><span>读取日语的现用文案与方案</span></li><li><code>metadata_coverage</code><span>改前能组成 38 个，改后 41 个</span></li></ol><p class="ans">多了 5 个词，少了 2 个。会丢掉的是「旅行 準備」（第 12 名）和「出張 リスト」（第 27 名）。</p></div>
+</div></section>
+
+<section><div class="wrap">
+<h2><span class="ph">日常会用到的，</span><span class="ph">也都在里面</span></h2>
+<ul class="also"><li><h3>名次历史</h3><p>每个词最多查到第 200 名。未上榜的日子断开，不画成 0。</p></li><li><h3>评分</h3><p>各国的评分与评价数，每天记录一次，可以看曲线。</p></li><li><h3>流量</h3><p>把 App Store Connect 的展示、产品页浏览与下载经 MCP 导入后，可以与名次变化对照。Apple 不提供每个词的下载数，这里只写推测。</p></li><li><h3>热搜词</h3><p>按国家和分类查看 Apple 公布的热门搜索词，也能翻看往期。</p></li><li><h3>自动更新名次</h3><p>加星的词和前 30 名每天更新，其余每周一次。频率和时段可以调整。</p></li><li><h3>数据留在本机</h3><p>不需要注册账号，追踪数据保存在你的 Mac 里。可以导出 CSV，也可以整库备份。</p></li></ul>
+</div></section>
+
+<section id="progress" class="prog"><div class="wrap">
+<h2>现在做到哪里</h2><p class="lead">目前由开发者自己每天使用。开放时间还没有定，定了会写在这一页。</p>
+<div class="road"><div style="--c:var(--green)"><h3>已经能用</h3><ul><li>名次、热度、难度与历史</li><li>找词、热搜词与商店搜索</li><li>文案的起草与对比</li><li>评分与流量</li><li>MCP 服务器、CSV 与备份</li></ul></div><div style="--c:var(--blue)"><h3>正在进行</h3><ul><li>长时间连续更新的稳定性</li><li>按日常使用改进操作</li></ul></div><div style="--c:var(--orange)"><h3>开放下载之前</h3><ul><li>Apple 公证，保证能正常安装</li><li>App 内自动更新</li><li>决定价格与授权方式</li><li>隐私政策与使用条款</li></ul></div></div>
+</div></section>
+
+<section id="faq"><div class="wrap faq">
+<div><h2>常见问题</h2><p class="lead">没有找到答案，或者想说说你需要什么，请写信。<br><a href="mailto:cpe.info@icloud.com?subject=PioneerASO">cpe.info@icloud.com</a></p></div>
+<div><details><summary>现在可以下载吗？</summary><p>还不可以。PioneerASO 仍在开发，本页先介绍它是什么、做到了哪里。</p></details><details><summary>会收费吗？</summary><p>还没有决定。确定后会在这一页写明价格与条件。</p></details><details><summary>名次从哪里来？</summary><p>来自 Apple 公开的搜索接口，每个词最多 200 名。它与 iPhone 上看到的结果可能有出入，尤其是第 6 名以后和评价很少的新 App，所以更适合看同一个词的变化。</p></details><details><summary>需要 Apple Ads 账号吗？</summary><p>只看名次、难度和评分不需要。要显示热度，需要你自己的 Apple Ads API 凭证，只读权限即可，不必投放广告。凭证保存在这台 Mac 的钥匙串里。</p></details><details><summary>难度是怎么算的？</summary><p>0～100，越低越容易。按搜索结果前 10 名的评价数，以及名称里是否包含这个词来计算，是 PioneerASO 自己的算法，不是 Apple 的数据。</p></details><details><summary>有 Windows 或 iPhone 版吗？</summary><p>没有，目前只做 Mac 版，也不在 Mac App Store 上架。</p></details></div>
+</div></section>
+</main>
+<footer><div class="wrap fine"><p>PioneerASO 是独立开发的工具，与 Apple Inc. 没有关联，也未获其认可。Apple、App Store、Apple Ads、iPhone、Mac、macOS 是 Apple Inc. 的商标。Claude 是 Anthropic 的商标。</p><p>本网站没有放置 Cookie、统计代码或广告。网站由 GitHub Pages 提供，GitHub 可能会记录访问者的 IP 地址。</p><p>© 2026 PioneerASO</p></div></footer>
+<script src="../assets/site.js" defer></script>
+</body>
+</html>

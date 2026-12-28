@@ -11,5 +11,5 @@ Allow: /
 User-agent: PerplexityBot
 Allow: /
 
-Sitemap: https://cpe-group-admin.github.io/MyNotes/site/sitemap.xml
+Sitemap: https://cpe-group-admin.github.io/Notes/site/sitemap.xml
 Sitemap: https://cpe-group-admin.github.io/PioneerASO/sitemap.xml
